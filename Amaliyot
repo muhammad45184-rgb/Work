@@ -1,0 +1,8 @@
+soniya = int(input("Soniya kiriting:"))
+
+soat = soniya // 3600
+qolgan_soniya = soniya % 3600
+daqiqa = qolgan_soniya // 60
+soniya = qolgan_soniya % 60
+
+print(soat, daqiqa, soniya, sep=":")
