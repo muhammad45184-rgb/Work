@@ -1,0 +1,15 @@
+"2-mashq"
+n = int(input("Son yozing:"))
+
+yuzlik = n // 100
+onlik = (n // 10) % 10
+birlik = n % 10
+
+
+yigindi = yuzlik + onlik + birlik
+kopaytma = yuzlik * onlik * birlik
+teskari = birlik * 100 + onlik * 10 + yuzlik
+
+print(f"Yig'indi: {yigindi}")
+print(f"Ko'paytma: {kopaytma}")
+print(f"Teskari: {teskari}")
