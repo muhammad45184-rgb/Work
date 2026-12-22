@@ -1,0 +1,9 @@
+baholar = [5, 4, 3, 5, 4, 2, 5]
+
+ortacha = round(sum(baholar) / len(baholar), 2)
+eng_yuqori = max(baholar)
+eng_past = min(baholar)
+
+print(f"O'rtacha baho: {ortacha}")
+print(f"Eng yuqori baho: {eng_yuqori}")
+print(f"Eng past baho: {eng_past}")
